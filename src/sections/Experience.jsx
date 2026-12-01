@@ -2,14 +2,14 @@ import { ExternalLink } from "lucide-react";
 
 const experiences = [
   {
-    period: "2026 — Present",
+    period: "Apr 2026 — Oct 2026",
     role: "AI & Frontend Developer",
     company: "AI Resume Analyser",
     companyUrl: "https://github.com/mearning7905-debug/AI-Resume-Analyser",
     description:
       "Designed and developed a browser-based AI resume analysis application that matches resumes to job descriptions and calculates real-time ATS compatibility scores with tailored feedback. Architected a serverless setup utilizing Puter.js for user authentication, cloud storage, and LLM inference, combined with a modular React, TypeScript, and Zustand state management workflow.",
     technologies: ["React", "TypeScript", "Puter.js", "Tailwind CSS", "Zustand", "Vite"],
-    current: true,
+    current: false,
   },
   {
     period: "Dec 2025 — Mar 2026",
@@ -17,8 +17,8 @@ const experiences = [
     company: "Codec Technologies",
     companyUrl: "https://codectechnologies.in/",
     description:
-      "Completed an internship focused on full-stack web development. Built a Secure E-Commerce Web Application from scratch, implementing user authentication, product management, shopping cart functionality, and secure payment processing. Gained hands-on experience with Python, SQLite, JavaScript, and modern web security practices.",
-    technologies: ["HTML", "CSS", "JavaScript", "Python", "Flask"],
+      "Completed an internship focused on full-stack web development. Built a Grocery Store Management System using Python and Flask with a three-tier architecture, implementing product management and order processing functionalities with MySQL database integration and a user-friendly interface using HTML, CSS, JavaScript, and Bootstrap.",
+    technologies: ["Python", "Flask", "MySQL", "HTML", "CSS", "JavaScript", "Bootstrap"],
     current: false,
   },
 ];
@@ -82,11 +82,10 @@ export const Experience = () => {
 
                 {/* Content */}
                 <div
-                  className={`pl-8 md:pl-0 ${
-                    idx % 2 === 0
-                      ? "md:pr-16 md:text-right"
-                      : "md:col-start-2 md:pl-16"
-                  }`}
+                  className={`pl-8 md:pl-0 ${idx % 2 === 0
+                    ? "md:pr-16 md:text-right"
+                    : "md:col-start-2 md:pl-16"
+                    }`}
                 >
                   <div
                     className={`glass p-6 rounded-2xl border border-primary/30 hover:border-primary/50 transition-all duration-500`}
@@ -110,9 +109,8 @@ export const Experience = () => {
                       {exp.description}
                     </p>
                     <div
-                      className={`flex flex-wrap gap-2 mt-4 ${
-                        idx % 2 === 0 ? "md:justify-end" : ""
-                      }`}
+                      className={`flex flex-wrap gap-2 mt-4 ${idx % 2 === 0 ? "md:justify-end" : ""
+                        }`}
                     >
                       {exp.technologies.map((tech, techIdx) => (
                         <span

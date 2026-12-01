@@ -14,17 +14,17 @@ const projects = [
       "A browser-based AI tool that uploads resumes, matches them to job descriptions using AI, and returns an ATS score with personalised feedback. Built with a serverless architecture using Puter.js for authentication, storage, and AI.",
     image: "/projects/ai-resume-analyzer.png",
     tags: ["React", "TypeScript", "Puter.js", "Tailwind CSS", "Zustand", "Vite"],
-    link: "https://github.com/mearning7905-debug/AI-Resume-Analyser",
+    link: "https://resume-analyzer-jade-sigma.vercel.app/auth?next=/",
     github: "https://github.com/mearning7905-debug/AI-Resume-Analyser",
   },
   {
-    title: "Secure E-Commerce Web Application",
+    title: "Grocery Store Management System",
     description:
-      "A full-featured secure e-commerce web application built during my internship at Codec Technologies. Features include user authentication, product catalog, shopping cart, secure payment integration, order management, and an admin dashboard. Built with a focus on security best practices including data encryption, input validation, and secure session management.",
-    image: "/projects/project2.png",
-    tags: ["HTML", "CSS", "JavaScript", "Python", "Flask", "SQLite"],
-    link: "https://github.com/mearning7905-debug/Secure-E-Commerce-Web-Application",
-    github: "https://github.com/mearning7905-debug/Secure-E-Commerce-Web-Application",
+      "A web-based grocery store management application built with Python and Flask using a three-tier architecture. Implements product management and order processing with MySQL database integration, paired with a user-friendly interface in HTML, CSS, JavaScript, and Bootstrap.",
+    image: "/projects/grocery-store.png",
+    tags: ["Python", "Flask", "MySQL", "HTML", "CSS", "JavaScript", "Bootstrap"],
+    link: "https://grocery-store-webapp.onrender.com",
+    github: "https://github.com/mearning7905-debug/Grocery_Store_Management_System",
   },
 ];
 
